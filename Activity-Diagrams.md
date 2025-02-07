@@ -31,3 +31,16 @@ This diagram represents the step-by-step process of logging progress in the **Ha
 
 This diagram helps visualize how users interact with the system when logging progress.
 
+![new2](https://github.com/user-attachments/assets/b16e6fd4-2f9c-44c4-bb8e-567d2707bd00)
+## 🛠️ Activity Diagram - View Summary
+
+This diagram represents the step-by-step process of viewing the habit summary in the **Habit Tracker** system.
+
+### 📌 Flow:
+1. User selects "View Summary" from the menu.
+2. The system checks if any habits exist.
+3. If no habits exist, the system notifies the user.
+4. If habits exist, the system retrieves habit data.
+5. The system displays all tracked habits and their progress.
+
+This diagram helps visualize how users interact with the system when viewing their habit summary.
