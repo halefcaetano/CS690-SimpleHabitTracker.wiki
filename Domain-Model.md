@@ -1,14 +1,15 @@
-## 🛠️ Domain Model (Class Diagram)
+# 🛠️ Domain Model (Class Diagram)
 
-This diagram represents the class structure of the **Habit Tracker** application.
+This diagram represents the class structure of the Habit Tracker application.
 
-### 📌 Components:
-- **HabitTracker Class**: Manages the list of habits, allows adding habits, logging progress, and viewing summaries.
-- **Habit Class**: Represents an individual habit with a name and count.
-- **Storage Class**: Handles saving and loading of habit data.
+## 📌 Components:
+- **User Class**: Represents the user.
+- **Habit Class**: Represents an individual habit.
+- **Tracker Class**: Manages habit tracking data.
 
-### 🔹 Relationships:
-- The **HabitTracker** class manages multiple **Habit** instances.
-- The **Storage** class interacts with **HabitTracker** to save and load data.
+## 🔹 Relationships:
+- A **User** can have multiple **Habits** (1-to-Many).
+- A **Habit** belongs to a **Tracker** (1-to-Many).
 
-This structure ensures the **Habit Tracker** is modular and maintainable.
+### 📷 Domain Model Diagram:
+![Domain Model](https://github.com/halefcaetano/CS690-SimpleHabitTracker/blob/main/1image.png?raw=true)
