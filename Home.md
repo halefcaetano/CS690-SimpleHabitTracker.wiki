@@ -48,17 +48,15 @@ Existing habit trackers feel too rigid, and she wants a simple way to track dail
 ---
 
 ## 🔍 Functional Requirements
-- [#10](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/10) **Add a Habit**
-- [#11](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/11) **Log Progress**
-- [#12](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/12) **View Summary**
-- [#13](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/13) **Edit a Habit**
-- [#14](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/14) **Delete a Habit**
-
----
+- [#2](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/2) **Add a Habit**
+- [#3](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/3) **Log Progress**
+- [#4](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/4) **View Summary**
+- [#NEW](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/NEW) **Edit a Habit**
+- [#NEW](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/NEW) **Delete a Habit**
 
 ## ⚙️ Non-Functional Requirements
 - [#7](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/7) **Must Work on .NET 8**
 - [#5](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/5) **Console-Based UI**
-- [#15](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/15) **Performance: Must respond within 1 second**
-- [#16](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/16) **Storage: Should allow at least 1000 habits per user**
-- [#17](https://github.com/halefca
+- [#NEW](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/NEW) **Performance: Must respond within 1 second**
+- [#NEW](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/NEW) **Storage: Should allow at least 1000 habits per user**
+- [#NEW](https://github.com/halefcaetano/CS690-SimpleHabitTracker/issues/NEW) **UI should work on mobile and desktop**
