@@ -94,9 +94,3 @@ The user interface is based on a **console-based** design where users interact u
 
 ---
 
-### **✅ Final Steps**
-✔ **Edit the Home Page Wiki** and add the UI Design section at the bottom.  
-✔ **Save and review the changes.**  
-✔ **Now your project follows the correct structure!**  
-
-🚀 **Let me know if you need any more help!**
