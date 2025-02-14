@@ -43,4 +43,4 @@ This diagram represents the step-by-step process of viewing the habit summary in
 - The system displays all tracked habits and their progress.  
 
 📷 **Activity Diagram:**  
-![View Summary Diagram](PASTE_YOUR_IMAGE_URL_HERE)  
+![View Summary Diagram](https://github.com/halefcaetano/CS690-SimpleHabitTracker/blob/main/4image.png?raw=true)  
