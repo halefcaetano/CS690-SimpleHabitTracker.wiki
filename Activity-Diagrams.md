@@ -28,7 +28,7 @@ This diagram represents the step-by-step process of logging progress in the Habi
 - **If it exists**, the system increments the habit’s progress count and confirms success.  
 
 📷 **Activity Diagram:**  
-![Log Progress Diagram](PASTE_YOUR_IMAGE_URL_HERE)  
+![Log Progress Diagram](https://github.com/halefcaetano/CS690-SimpleHabitTracker/blob/main/3image.png?raw=true)  
 
 ---
 
