@@ -1,28 +1,24 @@
 # CS690 Simple Habit Tracker
 
-## 📌 Business Requirements  
+📌 Business Requirements
 Scenario: A Day in the Life of Maya
 Maya struggles to maintain habits like drinking water, stretching, and reading.
 Existing habit trackers feel too rigid, making it hard for her to stay consistent.
 
 She wants a simple, flexible way to track her daily progress without feeling overwhelmed.
 
-🌟 Goals of This App:
+🌟 Goals of This App
 ✅ Simple & Flexible Tracking – Users can manually log habits and adjust progress if they forget to track on time.
 ✅ Quick & Intuitive Logging – Users can increment habit progress manually instead of an automatic counter.
 ✅ Personalized Summaries – Users can filter progress reports by habit to focus on specific areas.
 ✅ Motivational Streaks – Users can view their longest streaks & personal bests for extra motivation.
 
-🔒 Constraints:
+🔒 Constraints
 🚀 Must be a console application (no graphical UI).
 💻 Built using .NET 8 (C#) for cross-platform compatibility.
 🌐 Should not require online connectivity (fully offline functionality).
 
-
----
-
-## 🎯 Use Cases  
-
+🎯 Use Cases
 📝 Use Case 1: Add a New Habit
 User Goal: Add a new habit to track.
 
@@ -66,10 +62,7 @@ Steps:
 
 ✅ Success Outcome: The user can see their best streaks, encouraging consistency.
 
-
----
-
-## 🔍 Functional Requirements
+🔍 Functional Requirements
 #2 Add a Habit
 Description: The system must allow users to add a new habit to track.
 
@@ -110,61 +103,33 @@ Processing: The system removes the habit and all its associated data.
 Output: The habit no longer appears in the list.
 ✅ Success Criteria: Users can delete unnecessary habits.
 
-## ⚙️ Non-Functional Requirements
-#7 Must Work on .NET 8
-The application must be developed using .NET 8 (C#) to ensure compatibility and maintainability.
-✅ Compliance: The application follows the latest .NET standards.
+⚙️ Non-Functional Requirements
+✅ Must Work on .NET 8
+✅ Console-Based UI
+✅ Performance: Must Respond Within 1 Second
+✅ Storage: Should Allow at Least 1000 Habits Per User
+✅ UI Should Work on Mobile and Desktop (Console Emulator Support Only)
+🖥️ UI Design
+The user interface is a console-based design where users interact using keyboard inputs.
 
-#5 Console-Based UI
-The user interface must be a text-based console application with clear navigation and interaction.
-✅ Compliance: The application runs fully in the console environment.
+🌟 Main Menu
+1️⃣ Add a Habit
+2️⃣ Log Progress
+3️⃣ View Summary
+4️⃣ Edit a Habit
+5️⃣ Delete a Habit
+6️⃣ Exit
 
-#NEW Performance: Must Respond Within 1 Second
-The system must execute any user request within 1 second to ensure a smooth experience.
-This applies to adding habits, logging progress, editing, deleting, and viewing summaries.
-✅ Success Criteria: No noticeable lag during normal use.
-
-#NEW Storage: Should Allow at Least 1000 Habits Per User
-The system must be able to store and manage at least 1000 habits per user without performance issues.
-The storage should be optimized to prevent slowdowns as habit count increases.
-✅ Success Criteria: Users can track a large number of habits without performance degradation.
-
-#NEW UI Should Work on Mobile and Desktop
-The console UI must be responsive on both desktop and mobile environments (if running in a mobile-friendly terminal).
-However, a dedicated mobile app (GUI) is not required in this version.
-✅ Success Criteria: The application should work properly when accessed from a mobile terminal emulator.
-
-
-  
-
----
-
-## 🖥️ UI Design  
-The user interface is based on a **console-based** design where users interact using keyboard inputs.
-
-### 🌟 Main Menu  
-- The system presents three main options:  
-  1️⃣ Add a Habit  
-  2️⃣ Log Progress  
-  3️⃣ View Summary  
-
-### 📝 Adding a Habit  
-- User selects **"Add Habit"** from the menu.  
-- System asks for the habit name.  
-- User enters habit name (e.g., "Drink Water").  
-- The habit is **saved** and displayed in the habit list.  
-
-### 📊 Logging Progress  
-- User selects **"Log Progress"** from the menu.  
-- System asks which habit to update.  
-- User enters the habit name.  
-- System increases the habit's progress count and confirms the update.  
-
-### 📅 Viewing Summary  
-- User selects **"View Summary"** from the menu.  
-- The system displays a **list of habits** along with their progress.  
-
-🔗 **[View Full UI Design](https://github.com/roadswitcher/cs690_final_project/wiki/UI-Design)**  
-
----
-
+📊 Logging Progress
+User selects "Log Progress" from the menu.
+System asks which habit to update.
+User enters the habit name.
+System increases the habit's progress count and confirms the update.
+📅 Viewing Summary
+User selects "View Summary" from the menu.
+The system displays all habits or a specific habit’s progress.
+✅ Updated Features List
+✅ Manual Counter Adjustment: Users can enter multiple days when logging progress.
+✅ Filtered Summary by Habit: Users can view progress for a specific habit instead of all at once.
+✅ Edit Habit Feature: Users can rename an existing habit without losing progress.
+✅ Delete Habit Feature: Users can remove a habit from their list permanently.
