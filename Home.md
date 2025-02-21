@@ -69,6 +69,7 @@ Steps:
 
 ---
 
+🔍 Functional Requirements
 #2 Add a Habit
 Description: The system must allow users to add a new habit to track.
 
@@ -132,6 +133,7 @@ The storage should be optimized to prevent slowdowns as habit count increases.
 The console UI must be responsive on both desktop and mobile environments (if running in a mobile-friendly terminal).
 However, a dedicated mobile app (GUI) is not required in this version.
 ✅ Success Criteria: The application should work properly when accessed from a mobile terminal emulator.
+
 
   
 
