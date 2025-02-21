@@ -130,7 +130,7 @@ System increases the habit's progress count and confirms the update.
 User selects "View Summary" from the menu.
 The system displays all habits or a specific habit’s progress.
 ## ✅ Updated Features List
-#✅ Manual Counter Adjustment: Users can enter multiple days when logging progress.
-#✅ Filtered Summary by Habit: Users can view progress for a specific habit instead of all at once.
-#✅ Edit Habit Feature: Users can rename an existing habit without losing progress.
-#✅ Delete Habit Feature: Users can remove a habit from their list permanently.
+# ✅ Manual Counter Adjustment: Users can enter multiple days when logging progress.
+# ✅ Filtered Summary by Habit: Users can view progress for a specific habit instead of all at once.
+# ✅ Edit Habit Feature: Users can rename an existing habit without losing progress.
+# ✅ Delete Habit Feature: Users can remove a habit from their list permanently.
