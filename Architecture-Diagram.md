@@ -56,4 +56,3 @@ This diagram represents the system architecture of the **Habit Tracker Applicati
 
 ---
 
- 
