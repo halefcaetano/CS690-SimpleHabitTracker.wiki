@@ -1,6 +1,6 @@
 # 🏗️ Architecture Diagram
 
-This diagram represents the **system architecture** of the **Habit Tracker Application**, illustrating the flow of data between the **User Interface (UI), Business Logic, and Data Storage layers**.
+This diagram represents the **system architecture** of the **Habit Tracker Application**, illustrating how the **User Interface (UI), Business Logic, and Data Storage layers** interact.
 
 ---
 
@@ -11,13 +11,13 @@ This diagram represents the **system architecture** of the **Habit Tracker Appli
 
 ## 🔹 **System Layers & Components**
 
-### **1️⃣ User Interface (UI Layer)**
-- **Habit Manager**: Allows users to create, edit, and delete habits.
-- **Progress Tracker**: Enables users to log progress and view habit tracking history.
+### **1️⃣ User Interface Layer (UI)**
+- **Habit Manager**: Handles user actions related to creating, modifying, and deleting habits.
+- **Progress Tracker**: Allows users to log progress and view habit tracking history.
 
 ### **2️⃣ Business Logic Layer**
 - **Habit Service**: Processes habit-related actions (add, edit, delete).
-- **Progress Service**: Manages progress tracking, ensuring consistency.
+- **Progress Service**: Manages progress tracking and streaks.
 - **Validation Module**: Ensures correct data input and prevents errors.
 - **Data Storage Module**: Interfaces with the storage system to save and retrieve data.
 
@@ -26,7 +26,7 @@ This diagram represents the **system architecture** of the **Habit Tracker Appli
 
 ---
 
-## 🔄 **Data Flow in the System**
+## 🔄 **How Data Flows in the System**
 
 ✅ **How data moves between the layers:**
 
@@ -54,4 +54,3 @@ This diagram represents the **system architecture** of the **Habit Tracker Appli
 | Diagram Tool     | Excalidraw for UML Diagrams |
 
 ---
-
