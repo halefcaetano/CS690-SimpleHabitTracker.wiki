@@ -12,4 +12,4 @@ This diagram represents the high-level architecture of the Habit Tracker system.
 - **Local Storage (File System/Database):** Stores habit information.
 
 📷 **Architecture Diagram:**  
-![Architecture Diagram](https://github.com/halefcaetano/CS690-SimpleHabitTracker/blob/main/5image.png?raw=true)  
+![Architecture Diagram](https://github.com/halefcaetano/CS690-SimpleHabitTracker/blob/main/image10.png?raw=true)  
