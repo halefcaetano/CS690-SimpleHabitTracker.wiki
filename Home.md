@@ -69,7 +69,7 @@ Steps:
 
 ---
 
-🔍 Functional Requirements
+## 🔍 Functional Requirements
 #2 Add a Habit
 Description: The system must allow users to add a new habit to track.
 
@@ -110,7 +110,7 @@ Processing: The system removes the habit and all its associated data.
 Output: The habit no longer appears in the list.
 ✅ Success Criteria: Users can delete unnecessary habits.
 
-⚙️ Non-Functional Requirements
+## ⚙️ Non-Functional Requirements
 #7 Must Work on .NET 8
 The application must be developed using .NET 8 (C#) to ensure compatibility and maintainability.
 ✅ Compliance: The application follows the latest .NET standards.
