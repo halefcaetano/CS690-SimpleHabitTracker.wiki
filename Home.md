@@ -1,19 +1,23 @@
 # CS690 Simple Habit Tracker
 
 ## 📌 Business Requirements  
-**Scenario: A Day in the Life of Maya**  
-Maya struggles to maintain habits like drinking water, stretching, and reading.  
-Existing habit trackers feel too rigid, and she wants a simple way to track daily progress.
+Scenario: A Day in the Life of Maya
+Maya struggles to maintain habits like drinking water, stretching, and reading.
+Existing habit trackers feel too rigid, making it hard for her to stay consistent.
 
-### 🌟 Goals of This App:
-1️⃣ Provide an easy way to add and track habits.  
-2️⃣ Allow users to log progress quickly.  
-3️⃣ Display habit summaries in a non-intrusive way.  
+She wants a simple, flexible way to track her daily progress without feeling overwhelmed.
 
-### 🔒 Constraints:
-- Must be a **console application**.  
-- Built using **.NET 8 (C#)**.  
-- Should not require **online connectivity**.  
+🌟 Goals of This App:
+✅ Simple & Flexible Tracking – Users can manually log habits and adjust progress if they forget to track on time.
+✅ Quick & Intuitive Logging – Users can increment habit progress manually instead of an automatic counter.
+✅ Personalized Summaries – Users can filter progress reports by habit to focus on specific areas.
+✅ Motivational Streaks – Users can view their longest streaks & personal bests for extra motivation.
+
+🔒 Constraints:
+🚀 Must be a console application (no graphical UI).
+💻 Built using .NET 8 (C#) for cross-platform compatibility.
+🌐 Should not require online connectivity (fully offline functionality).
+
 
 ---
 
