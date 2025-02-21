@@ -1,56 +1,51 @@
-# 🏗️ Architecture Diagram
+# 🏗️ Architecture Diagram  
 
-This diagram represents the **system architecture** of the **Habit Tracker Application**, illustrating how the **User Interface (UI), Business Logic, and Data Storage layers** interact.
+This diagram represents the system architecture of the **Habit Tracker Application**, illustrating how the **User Interface (UI), Business Logic, and Data Storage layers** interact.  
 
----
-
-## 📷 **Architecture Diagram**
+## 📷 Architecture Diagram  
 ![Architecture Diagram](https://github.com/halefcaetano/CS690-SimpleHabitTracker/blob/main/image10.png?raw=true)  
 
----
+## 🔹 System Layers & Components  
 
-## 🔹 **System Layers & Components**
+### **1️⃣ User Interface Layer (UI)**  
+- **Habit Manager:** Allows users to create, modify, and delete habits.  
+- **Progress Tracker:** Enables users to log progress and view their habit history.  
+- **UI Interaction Module:** Connects the UI to the **Business Logic Layer**, sending user actions and retrieving processed data.  
 
-### **1️⃣ User Interface Layer (UI)**
-- **Habit Manager**: Handles user actions related to creating, modifying, and deleting habits.
-- **Progress Tracker**: Allows users to log progress and view habit tracking history.
+### **2️⃣ Business Logic Layer**  
+- **Habit Service:** Processes habit-related actions (**add, edit, delete**) and enforces business rules.  
+- **Progress Service:** Manages **progress tracking, streaks, and goal achievements**.  
+- **Validation Module:** Ensures **correct data input** (e.g., unique habit names, logical progress updates).  
+- **Data Storage Module:** Interacts with the **storage system** to **save and retrieve** data.  
+- **Background Task Processor (Optional):** Manages **habit reminders or scheduled tasks**.  
 
-### **2️⃣ Business Logic Layer**
-- **Habit Service**: Processes habit-related actions (add, edit, delete).
-- **Progress Service**: Manages progress tracking and streaks.
-- **Validation Module**: Ensures correct data input and prevents errors.
-- **Data Storage Module**: Interfaces with the storage system to save and retrieve data.
+### **3️⃣ Data Storage Layer**  
+- **Local Storage (File System / Database):** Stores all **habit and progress tracking data persistently**.  
+- **Data Access Layer (DAL):** Handles **CRUD operations** between the **Business Logic Layer and Data Storage**.  
 
-### **3️⃣ Data Storage Layer**
-- **Local Storage (File System / Database)**: Stores all habit and progress tracking data persistently.
+## 🔄 How Data Flows in the System  
 
----
+### ✅ **User Action (UI Layer)**  
+1. A user **adds a habit** via the Habit Manager.  
+2. A user **logs progress** using the Progress Tracker.  
 
-## 🔄 **How Data Flows in the System**
+### ✅ **Processing (Business Logic Layer)**  
+3. The request is sent to the **Habit Service**, which **validates** and **processes** the request.  
+4. The **Progress Service** updates the user’s progress records and streaks.  
 
-✅ **How data moves between the layers:**
-
-1️⃣ **User Action (UI Layer)**
-   - A user adds a habit using **Habit Manager**.
-   - A user logs progress using **Progress Tracker**.
-
-2️⃣ **Processing (Business Logic Layer)**
-   - The request is sent to **Habit Service**, which validates and processes the request.
-   - The **Progress Service** updates the user’s progress records.
-
-3️⃣ **Storage & Retrieval (Data Layer)**
-   - The **Data Storage Module** saves or retrieves information from **Local Storage (Database/File System)**.
-   - Updated data is sent back to the **UI Layer** for display.
+### ✅ **Storage & Retrieval (Data Layer)**  
+5. The **Data Storage Module** saves/retrieves data from **Local Storage (Database/File System)**.  
+6. The updated data is sent back to the **UI Layer** for display.  
 
 ---
 
-## 🛠️ **Technologies Used**
+## 🛠️ Technologies Used  
 
-| Component          | Technology |
-|-------------------|------------|
-| User Interface   | .NET 8 (C#) - Console App |
-| Business Logic   | C# (Service Classes) |
-| Data Storage     | JSON File or SQLite Database |
-| Diagram Tool     | Excalidraw for UML Diagrams |
+| **Component**        | **Technology**                    |
+|----------------------|----------------------------------|
+| **User Interface**   | .NET 8 (C#) - Console App       |
+| **Business Logic**   | C# (Service Classes)            |
+| **Data Storage**     | JSON File or SQLite Database    |
+| **Diagram Tool**     | Excalidraw for UML Diagrams     |
 
 ---
