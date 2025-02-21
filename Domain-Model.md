@@ -9,6 +9,7 @@ This diagram represents the **class structure** of the Habit Tracker application
 - **User Class** – Represents a user of the application.  
 - **Habit Class** – Represents an individual habit being tracked.  
 - **Tracker Class** – Manages the habit tracking data, including progress logs.  
+- **Progress Log Class** – Records individual habit completion over time.  
 
 ---
 
