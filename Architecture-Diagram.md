@@ -56,7 +56,3 @@ This diagram represents the system architecture of the **Habit Tracker Applicati
 
 ---
 
-## 📌 Notes  
-- The **Architecture Diagram** above will be **automatically rendered** in **GitHub Wiki**.  
-- This documentation follows **GitHub Wiki best practices** and is fully structured.  
-- No further modifications are required—this version is **finalized and ready**. 🚀  
