@@ -69,21 +69,71 @@ Steps:
 
 ---
 
-## 🔍 Functional Requirements  
-- [#2](https://github.com/roadswitcher/cs690_final_project/issues/2) **Add a Habit**  
-- [#3](https://github.com/roadswitcher/cs690_final_project/issues/3) **Log Progress**  
-- [#4](https://github.com/roadswitcher/cs690_final_project/issues/4) **View Summary**  
-- [#NEW](https://github.com/roadswitcher/cs690_final_project/issues/NEW) **Edit a Habit**  
-- [#NEW](https://github.com/roadswitcher/cs690_final_project/issues/NEW) **Delete a Habit**  
+#2 Add a Habit
+Description: The system must allow users to add a new habit to track.
 
----
+Input: Habit name (e.g., Drink Water).
+Processing: The habit is stored in the system.
+Output: The new habit is displayed in the list of tracked habits.
+✅ Success Criteria: Users can create and track multiple habits.
 
-## ⚙️ Non-Functional Requirements  
-- [#7](https://github.com/roadswitcher/cs690_final_project/issues/7) **Must Work on .NET 8**  
-- [#5](https://github.com/roadswitcher/cs690_final_project/issues/5) **Console-Based UI**  
-- [#NEW](https://github.com/roadswitcher/cs690_final_project/issues/NEW) **Performance: Must respond within 1 second**  
-- [#NEW](https://github.com/roadswitcher/cs690_final_project/issues/NEW) **Storage: Should allow at least 1000 habits per user**  
-- [#NEW](https://github.com/roadswitcher/cs690_final_project/issues/NEW) **UI should work on mobile and desktop**  
+#3 Log Progress (with Manual Adjustment)
+Description: Users must be able to log progress for a habit, including manual adjustments.
+
+Input: Habit name and the number of days to log.
+Processing: The system increases the counter by the entered number.
+Output: The updated habit progress is displayed.
+✅ Success Criteria: Users can log multiple days at once, making tracking more flexible.
+
+#4 View Summary (Filtered by Habit)
+Description: Users can view a summary of all habits or filter by a specific habit.
+
+Input: User selects "All Habits" or enters a specific habit name.
+Processing: The system retrieves and displays the relevant progress.
+Output: The habit summary is displayed based on the selected filter.
+✅ Success Criteria: Users can view detailed habit summaries.
+
+#NEW Edit a Habit
+Description: Users must be able to edit an existing habit’s name.
+
+Input: Old habit name and new habit name.
+Processing: The system renames the habit while keeping the progress.
+Output: The updated habit name is displayed in the list.
+✅ Success Criteria: Users can modify habit names without losing data.
+
+#NEW Delete a Habit
+Description: Users must be able to remove a habit from their list.
+
+Input: Habit name to delete.
+Processing: The system removes the habit and all its associated data.
+Output: The habit no longer appears in the list.
+✅ Success Criteria: Users can delete unnecessary habits.
+
+⚙️ Non-Functional Requirements
+#7 Must Work on .NET 8
+The application must be developed using .NET 8 (C#) to ensure compatibility and maintainability.
+✅ Compliance: The application follows the latest .NET standards.
+
+#5 Console-Based UI
+The user interface must be a text-based console application with clear navigation and interaction.
+✅ Compliance: The application runs fully in the console environment.
+
+#NEW Performance: Must Respond Within 1 Second
+The system must execute any user request within 1 second to ensure a smooth experience.
+This applies to adding habits, logging progress, editing, deleting, and viewing summaries.
+✅ Success Criteria: No noticeable lag during normal use.
+
+#NEW Storage: Should Allow at Least 1000 Habits Per User
+The system must be able to store and manage at least 1000 habits per user without performance issues.
+The storage should be optimized to prevent slowdowns as habit count increases.
+✅ Success Criteria: Users can track a large number of habits without performance degradation.
+
+#NEW UI Should Work on Mobile and Desktop
+The console UI must be responsive on both desktop and mobile environments (if running in a mobile-friendly terminal).
+However, a dedicated mobile app (GUI) is not required in this version.
+✅ Success Criteria: The application should work properly when accessed from a mobile terminal emulator.
+
+  
 
 ---
 
