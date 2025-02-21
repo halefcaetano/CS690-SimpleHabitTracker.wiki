@@ -1,6 +1,6 @@
 # CS690 Simple Habit Tracker
 
-📌 Business Requirements
+## 📌 Business Requirements
 Scenario: A Day in the Life of Maya
 Maya struggles to maintain habits like drinking water, stretching, and reading.
 Existing habit trackers feel too rigid, making it hard for her to stay consistent.
@@ -18,7 +18,7 @@ She wants a simple, flexible way to track her daily progress without feeling ove
 💻 Built using .NET 8 (C#) for cross-platform compatibility.
 🌐 Should not require online connectivity (fully offline functionality).
 
-🎯 Use Cases
+## 🎯 Use Cases
 📝 Use Case 1: Add a New Habit
 User Goal: Add a new habit to track.
 
@@ -62,7 +62,7 @@ Steps:
 
 ✅ Success Outcome: The user can see their best streaks, encouraging consistency.
 
-🔍 Functional Requirements
+## 🔍 Functional Requirements
 #2 Add a Habit
 Description: The system must allow users to add a new habit to track.
 
@@ -103,13 +103,14 @@ Processing: The system removes the habit and all its associated data.
 Output: The habit no longer appears in the list.
 ✅ Success Criteria: Users can delete unnecessary habits.
 
-⚙️ Non-Functional Requirements
+## ⚙️ Non-Functional Requirements
 ✅ Must Work on .NET 8
 ✅ Console-Based UI
 ✅ Performance: Must Respond Within 1 Second
 ✅ Storage: Should Allow at Least 1000 Habits Per User
 ✅ UI Should Work on Mobile and Desktop (Console Emulator Support Only)
-🖥️ UI Design
+
+## 🖥️ UI Design
 The user interface is a console-based design where users interact using keyboard inputs.
 
 🌟 Main Menu
