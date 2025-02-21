@@ -30,14 +30,14 @@ This diagram represents the system architecture of the **Habit Tracker Applicati
 ## 🔄 How Data Flows in the System  
 
 ### ✅ **User Action (UI Layer)**  
-1. The **user creates a habit** via the Habit Manager.  
-2. The **user logs progress** using the Progress Tracker.  
+1. The **user creates a habit** via the **Habit Manager**.  
+2. The **user logs progress** using the **Progress Tracker**.  
 
 ### ✅ **Processing (Business Logic Layer)**  
 3. The **Habit Manager** sends the habit data to the **Habit Service**.  
 4. The **Habit Service** validates the data using the **Validation Module**.  
 5. If valid, the **Habit Service** sends the data to the **Data Storage Module** for persistence.  
-6. The **Progress Service** updates the user's streaks and tracking records.  
+6. The **Progress Service** updates the user's **streaks and tracking records**.  
 
 ### ✅ **Storage & Retrieval (Data Layer)**  
 7. The **Data Storage Module** interacts with the **Data Access Layer (DAL)** to **store or retrieve** the habit data from **Local Storage (File System/Database)**.  
@@ -56,3 +56,4 @@ This diagram represents the system architecture of the **Habit Tracker Applicati
 
 ---
 
+ 
