@@ -22,4 +22,4 @@ This diagram represents the **class structure** of the Habit Tracker application
 ---
 
 ## 📷 **Domain Model Diagram:**  
-![Domain Model](https://github.com/halefcaetano/CS690-SimpleHabitTracker/blob/main/1image.png?raw=true)
+![Domain Model](https://github.com/halefcaetano/CS690-SimpleHabitTracker/blob/main/image9.png?raw=true)
