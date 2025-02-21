@@ -23,31 +23,49 @@ She wants a simple, flexible way to track her daily progress without feeling ove
 
 ## 🎯 Use Cases  
 
-### 📝 Use Case 1: Add a Habit  
-**User Goal:** Add a new habit to track.  
-**Steps:**  
-1️⃣ User selects "Add Habit".  
-2️⃣ User enters the name of the habit (e.g., "Drink Water").  
-3️⃣ The habit is saved in the system.  
+📝 Use Case 1: Add a New Habit
+User Goal: Add a new habit to track.
 
-✅ **Success Outcome:** Habit is stored and displayed in the list.  
+Steps:
+1️⃣ User selects "Add Habit".
+2️⃣ User enters the habit name (e.g., "Drink Water").
+3️⃣ The habit is saved in the system.
 
-### 📊 Use Case 2: Log Progress  
-**User Goal:** Log progress for a habit.  
-**Steps:**  
-1️⃣ User selects "Log Progress".  
-2️⃣ User enters the habit name.  
-3️⃣ The app increases the counter for that habit.  
+✅ Success Outcome: The habit is stored and displayed in the list of tracked habits.
 
-✅ **Success Outcome:** The updated progress is displayed.  
+📊 Use Case 2: Log Progress (with Manual Adjustment)
+User Goal: Log progress for a habit.
 
-### 📅 Use Case 3: View Summary  
-**User Goal:** See progress for all tracked habits.  
-**Steps:**  
-1️⃣ User selects "View Summary".  
-2️⃣ The app displays all habits and their progress.  
+Steps:
+1️⃣ User selects "Log Progress".
+2️⃣ User enters the habit name.
+3️⃣ User is asked: "How many days do you want to log?"
+4️⃣ User enters a number (e.g., "2" if they forgot to log a previous day).
+5️⃣ The app increases the counter by the entered value.
 
-✅ **Success Outcome:** The user sees their habit progress in a simple format.  
+✅ Success Outcome: The updated progress is displayed with the correct number of days logged.
+
+📅 Use Case 3: View Summary (Filtered by Habit)
+User Goal: See progress for all or a specific tracked habit.
+
+Steps:
+1️⃣ User selects "View Summary".
+2️⃣ The app asks: "View all habits or a specific habit?"
+3️⃣ If "All Habits", the app displays all habits with their progress.
+4️⃣ If "Specific Habit", the app asks for the habit name and shows progress only for that habit.
+
+✅ Success Outcome: The user sees habit progress in a clear and customizable format.
+
+🏆 Use Case 4: View Habit Streaks & Leaderboard
+User Goal: See streaks and personal bests for motivation.
+
+Steps:
+1️⃣ User selects "View Streaks & Leaderboard".
+2️⃣ The app displays the longest streaks for each habit.
+3️⃣ (Optional) If a leaderboard is included, the app ranks habits based on streaks.
+
+✅ Success Outcome: The user can see their best streaks, encouraging consistency.
+
 
 ---
 
