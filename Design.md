@@ -1,5 +1,3 @@
-![image2](https://github.com/user-attachments/assets/6359f8a4-6b19-4d28-b587-9be1798a2bd0)
-
 ## 🛠️ Class Diagram (Domain Model)
 
 This diagram represents the main classes and their relationships in the **Habit Tracker** system.
